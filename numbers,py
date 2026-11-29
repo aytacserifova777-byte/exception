@@ -1,0 +1,24 @@
+while True:
+    try:
+        n = int(input("Ədəd daxil edin: "))
+        break
+    except ValueError:
+        print("Zəhmət olmasa tam ədəd daxil edin")
+numbers=[]
+for i in range (1,n+1):
+    numbers.append(i**2)
+print(numbers)
+
+divisible=[]
+for i in range (1,n+1):
+   if i%3==0 and  i%5!=0:  
+    divisible.append(i) 
+print(divisible)  
+    
+table =[]
+for i in range (1,n+1):
+    row=[]
+    for j in range (1,n+1):
+        row.append(i*j)
+    table.append(row)
+print(table)          
